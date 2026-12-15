@@ -55,9 +55,6 @@ export default async function BlogPage() {
                     <Badge variant="outline" className="border-[#c5d9d9] text-[#0f1a1a]">
                       Field note
                     </Badge>
-                    {post.publishedAt ? (
-                      <span className="text-xs text-[#5a7a7b]">{new Date(post.publishedAt).toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' })}</span>
-                    ) : null}
                   </div>
                   <Link href={buildPostUrl('comment', post.slug)} className="mt-3 block text-lg font-semibold text-[#0f1a1a] hover:text-[#1A4D4E]">
                     {post.title}
